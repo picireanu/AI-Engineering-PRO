@@ -1,0 +1,4 @@
+# Local bridge baseline
+The task JSON is public data, not executable code. Local operator approval is required before running any supported check. The baseline has no shell command field, path input, drawing upload, or automatic update mechanism. Reports remain local until the operator chooses to share them.
+External candidates: microsoft/UFO (Ollama support documented with limitations), debug23win/autocad-mcp (2027 build documented, live startup not yet validated), michaelwachter20/civil3d-mcp-unified (2027 author-reported test only), KevinGriffin-new/civil3d-mcp (verify target framework).
+Acceptance gate: audit source and dependency licenses, pin revisions, compile and test on a blank drawing on the target Windows/Civil 3D build; require explicit approvals for writes and rollback tests. Do not attach a self-hosted runner to this public repository. No client data in tasks, issues or reports.
