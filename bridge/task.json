@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "baseline-001",
+  "checks": [
+    "cad.status",
+    "ollama.status",
+    "geometry.selftest"
+  ]
+}
